@@ -1,6 +1,3 @@
-Welcome to the wiki of translation project for the GSwMP tutorial!
-GSwMPチュートリアルの翻訳プロジェクトのウィキへようこそ！
-
 **GSwMP : Getting Started with Minecraft Pie 　マインクラフトパイで始めよう！**
 
 This is one of learning activities by young learners at Code2Create.Club to translate a tutorial made by Raspberry Pie Foundation into Japanese.
