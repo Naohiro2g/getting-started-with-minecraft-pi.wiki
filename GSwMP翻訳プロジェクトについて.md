@@ -1,4 +1,4 @@
-**GSwMP : Getting Started with Minecraft Pie 　マインクラフトパイで始めよう！**
+**GSwMP : Getting Started with Minecraft Pie 　マインクラフトパイを始めよう！**
 
 This is one of the learning activities by young learners at the [Code2Create.Club](https://code2create.club/en/what-is-code2create-club-en/) to translate a tutorial made by Raspberry Pie Foundation into Japanese.　Started on October 2018.
 
