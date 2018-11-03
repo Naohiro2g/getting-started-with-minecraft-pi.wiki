@@ -4,7 +4,7 @@ This is one of the learning activities by young learners at the [Code2Create.Clu
 
 [Code2Create.Club](https://code2create.club/ja/what-is-code2create-club/)の若い学習者たちの学習活動のひとつ、ラズパイ財団のチュートリアルを日本語に翻訳するプロジェクトです。2018年10月に始まりました。
 
-* 元ネタは、[Getting Started with Minecraft Pie](https://projects.raspberrypi.org/en/projects/getting-started-with-minecraft-pi)
+* 元ネタは、[Getting Started with Minecraft Pie](https://projects.raspberrypi.org/en/projects/getting-started-with-minecraft-pi/)
 
 * 本家のGitHubリポジトリは、https://github.com/raspberrypilearning/getting-started-with-minecraft-pi
 
